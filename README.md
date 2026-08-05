@@ -1,6 +1,6 @@
 # Etsy Shop Scraper
 
-Extracts complete shop profiles from Etsy store pages — owner details, sales history, ratings, listings, social links, and contact emails.
+Extracts complete shop profiles from Etsy store pages: owner details, sales history, ratings, listings, social links, and contact emails.
 
 Built for lead generation and competitor research, where you need structured data on many shops rather than a handful looked up by hand.
 
